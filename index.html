@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Netquor Development — Public engineering &amp; research</title>
+<meta name="description" content="Open-source engineering and research from Netquor Technologies: hitron, ylctl, fleet-core and more. All code is public and free.">
+<meta name="theme-color" content="#050912">
+<meta property="og:title" content="Netquor Development">
+<meta property="og:description" content="Public development &amp; research projects from Netquor Technologies. All code is public and free/open-source.">
+<meta property="og:image" content="https://netquor.github.io/netquor.dev/assets/brand/social-png-nq-og-image-1200x630.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/brand/icon-svg-favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Netquor Development home">
+    <img src="assets/brand/icon-svg-nq-emblem-color-dark.svg" alt="" width="26" height="29">
+    <span>Netquor<span class="dim"> Development</span></span>
+  </a>
+  <nav class="topnav" aria-label="Primary">
+    <a href="#projects">Projects</a>
+    <a href="#approach">Approach</a>
+    <a href="#open">Open source</a>
+    <a href="#contact">Work with us</a>
+  </nav>
+  <div class="actions">
+    <a class="btn small ghost" href="https://github.com/Netquor" rel="noopener">GitHub ↗</a>
+    <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme" title="Toggle theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.4A8.6 8.6 0 0 1 9.6 4 8.6 8.6 0 1 0 20 14.4Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<section id="top" class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span> Netquor Technologies · Public development &amp; research</p>
+    <h1>Infrastructure tooling,<br><span class="grad">built in the open.</span></h1>
+    <p class="lede">
+      We reverse-engineer the gear that runs networks, then ship the documentation, clients and
+      tooling we wished already existed. Everything here is public, and free to use, fork, and improve.
+    </p>
+    <div class="cta-row">
+      <a class="btn primary" href="#projects">Explore projects</a>
+      <a class="btn" href="https://github.com/Netquor" rel="noopener">View on GitHub ↗</a>
+      <a class="quiet" href="https://netquor.com" rel="noopener">netquor.com ↗</a>
+    </div>
+  </div>
+  <div class="hero-card glass" aria-label="Sample terminal">
+    <div class="term-head"><i></i><i></i><i></i><span>~ / netquor</span></div>
+<pre><code><span class="c-dim">$</span> brew install netquor/tap/ylctl
+<span class="c-dim">$</span> go install github.com/Netquor/hitron/cli/cmd/hitron-cli@latest
+<span class="c-dim">$</span> hitron-cli monitor
+<span class="c-ok">✔</span> detects your gateway, streams live signal
+<span class="c-dim">$</span> git clone github.com/Netquor/fleet-core
+<span class="c-ok">✔</span> <span class="c-acc">open source · free · yours to fork</span><span class="caret"></span></code></pre>
+  </div>
+</section>
+
+<section class="stats" aria-label="At a glance">
+  <div class="glass"><strong data-count="3">3</strong><span>flagship projects</span></div>
+  <div class="glass"><strong>Go · Python</strong><span>primary languages</span></div>
+  <div class="glass"><strong>100%</strong><span>public &amp; open source</span></div>
+  <div class="glass"><strong>0</strong><span>paywalls, ever</span></div>
+</section>
+
+<section id="projects" class="section">
+  <div class="section-head">
+    <p class="eyebrow">Catalog</p>
+    <h2>Featured projects</h2>
+    <p class="muted">Live star counts and activity come straight from the GitHub API.</p>
+  </div>
+
+  <div class="grid">
+    <article class="card glass tone-teal" data-repo="Netquor/hitron">
+      <div class="card-top">
+        <span class="tag">Networking · DOCSIS &amp; MoCA</span>
+        <span class="meta"><span class="stars">★ <b>—</b></span></span>
+      </div>
+      <h3>hitron</h3>
+      <p>The golden source for Hitron HT-EM5, CODA6X and CODA-57 gear: a reverse-engineered API map with OpenAPI specs, a Python client, a Prometheus / OpenTelemetry exporter, Grafana dashboards, and a live terminal dashboard.</p>
+      <ul class="chips"><li>Python</li><li>Go CLI</li><li>OpenAPI 3</li><li>Prometheus</li><li>Grafana</li></ul>
+      <div class="card-links">
+        <a class="btn small primary" href="https://hitron.netquor.dev" rel="noopener">Docs site ↗</a>
+        <a class="btn small" href="https://github.com/Netquor/hitron" rel="noopener">Source</a>
+      </div>
+    </article>
+
+    <article class="card glass tone-blue" data-repo="Netquor/ylctl">
+      <div class="card-top">
+        <span class="tag">VoIP · CLI</span>
+        <span class="meta"><span class="stars">★ <b>—</b></span></span>
+      </div>
+      <h3>ylctl</h3>
+      <p>A command-line tool to diagnose and bring up Yealink desk phones from inside the network. Provisioning and troubleshooting in a single static binary, installable with Homebrew.</p>
+      <ul class="chips"><li>Go</li><li>Apache-2.0</li><li>Homebrew</li><li>Yealink</li></ul>
+      <div class="card-links">
+        <a class="btn small primary" href="https://github.com/Netquor/ylctl" rel="noopener">Source ↗</a>
+        <a class="btn small" href="https://github.com/Netquor/homebrew-tap" rel="noopener">Homebrew tap</a>
+      </div>
+    </article>
+
+    <article class="card glass tone-violet" data-repo="Netquor/fleet-core">
+      <div class="card-top">
+        <span class="tag">Apple MDM · Server</span>
+        <span class="meta"><span class="stars">★ <b>—</b></span></span>
+      </div>
+      <h3>fleet-core</h3>
+      <p>Our extension of <a href="https://github.com/micromdm/nanomdm" rel="noopener">nanoMDM</a>: a minimalist Apple MDM server and library, with the missing features filled in and the rough edges sanded down for running real fleets.</p>
+      <ul class="chips"><li>Go</li><li>MIT</li><li>Apple MDM</li><li>nanoMDM fork</li></ul>
+      <div class="card-links">
+        <a class="btn small primary" href="https://github.com/Netquor/fleet-core" rel="noopener">Source ↗</a>
+        <a class="btn small" href="https://github.com/micromdm/nanomdm" rel="noopener">Upstream</a>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="sub">More from the org</h3>
+  <div class="mini-grid">
+    <a class="mini glass" href="https://github.com/Netquor/mongodb-tenant-proxy" rel="noopener"><b>mongodb-tenant-proxy</b><span>A tenant proxy for MongoDB.</span></a>
+    <a class="mini glass" href="https://github.com/Netquor/homebrew-tap" rel="noopener"><b>homebrew-tap</b><span>Homebrew tap for Netquor tools.</span></a>
+    <a class="mini glass" href="https://github.com/Netquor/netquor.com" rel="noopener"><b>netquor.com</b><span>The Netquor website source.</span></a>
+    <a class="mini glass" href="https://github.com/Netquor/webstudio" rel="noopener"><b>webstudio</b><span>Open source website builder fork.</span></a>
+  </div>
+</section>
+
+<section id="approach" class="section">
+  <div class="section-head">
+    <p class="eyebrow">How we work</p>
+    <h2>Research first, then ship it.</h2>
+  </div>
+  <div class="grid cols4">
+    <div class="card glass flat"><div class="num">01</div><h3>Map the unknown</h3><p>Firmware, protocols and undocumented APIs get traced, verified and written down before a line of product code.</p></div>
+    <div class="card glass flat"><div class="num">02</div><h3>Specs, not folklore</h3><p>OpenAPI documents and knowledge bases that are generated from the same registry the code uses.</p></div>
+    <div class="card glass flat"><div class="num">03</div><h3>Operable by default</h3><p>Metrics, health checks, dashboards and one-line installs, so tools are useful the minute they land.</p></div>
+    <div class="card glass flat"><div class="num">04</div><h3>Honest about limits</h3><p>Experimental means experimental. We label what is verified on real hardware and what is not.</p></div>
+  </div>
+</section>
+
+<section id="open" class="section">
+  <div class="open glass">
+    <div>
+      <p class="eyebrow">Open source</p>
+      <h2>All code is public and free.</h2>
+      <p class="muted">Projects ship under permissive licenses (Apache-2.0 and MIT). Use them at work, fork them, send patches, or just read the code. If something here saves you a weekend, we would love a star or an issue.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://github.com/Netquor" rel="noopener">github.com/Netquor ↗</a>
+        <a class="btn" href="https://github.com/Netquor/netquor.dev" rel="noopener">Fork this site</a>
+      </div>
+    </div>
+    <img class="open-logo" src="assets/brand/primary-svg-nq-logo-primary-color-dark.svg" alt="Netquor Technologies logo" width="420" height="252" loading="lazy">
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="section-head center">
+    <p class="eyebrow">Hiring managers · partners · contributors</p>
+    <h2>Let's build something.</h2>
+    <p class="muted">Looking to collaborate, sponsor research, or hire engineers who document their work? Start at our site.</p>
+    <div class="cta-row center">
+      <a class="btn primary" href="https://netquor.com" rel="noopener">Visit netquor.com ↗</a>
+      <a class="btn" href="https://github.com/Netquor" rel="noopener">Browse the code</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="foot-brand">
+    <img src="assets/brand/icon-svg-nq-emblem-color-dark.svg" alt="" width="22" height="25">
+    <span>© <span id="year">2026</span> <a href="https://netquor.com" rel="noopener">Netquor Technologies</a>. All code is public and free/open-source.</span>
+  </div>
+  <nav aria-label="Footer">
+    <a href="https://netquor.com" rel="noopener">netquor.com</a>
+    <a href="https://github.com/Netquor" rel="noopener">GitHub</a>
+    <a href="https://hitron.netquor.dev" rel="noopener">hitron docs</a>
+  </nav>
+</footer>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</body>
+</html>

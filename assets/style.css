@@ -171,3 +171,11 @@ main { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.faq { display: grid; gap: .8rem; max-width: 52rem; }
+.faq details { padding: 1.1rem 1.4rem; }
+.faq summary { cursor: pointer; font: 600 1.05rem var(--display); list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq p { margin-top: .8rem; color: var(--ink-soft); font-size: .97rem; }

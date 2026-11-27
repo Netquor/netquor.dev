@@ -1,0 +1,11 @@
+# Netquor Development
+
+> Public development and research projects from Netquor Technologies (Fargo-Moorhead, Midwest). All code is public and free/open-source.
+
+## Projects
+- [hitron](https://hitron.netquor.dev): API docs, OpenAPI specs, Python client, Prometheus/OpenTelemetry exporter, Grafana dashboards and a terminal dashboard for Hitron CODA60, CODA-57 and HT-EM5 cable modems. Source: https://github.com/Netquor/hitron
+- [ylctl](https://github.com/Netquor/ylctl): CLI to diagnose and bring up Yealink desk phones. Go, Apache-2.0.
+
+## Notes
+- Netquor is not affiliated with Midco, Midcontinent or Hitron. We do not distribute modem firmware.
+- Company site: https://netquor.com

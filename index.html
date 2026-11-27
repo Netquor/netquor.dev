@@ -3,14 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Netquor Development — Public engineering &amp; research</title>
-<meta name="description" content="Open-source engineering and research from Netquor Technologies: hitron, ylctl and more. All code is public and free.">
+<title>Netquor Development | Open-Source Hitron CODA Modem Tools, Fargo ND</title>
+<meta name="description" content="Open-source Hitron CODA / Midco-style cable modem tooling, Yealink phone tools and DOCSIS research from Netquor Technologies in Fargo-Moorhead, the Midwest. Free, public code.">
+<meta name="keywords" content="Hitron CODA, Midco modem, Midcontinent modem, Midco modem firmware, CODA60, CODA-57, DOCSIS 3.1, Fargo, Moorhead, Midwest, open source, Prometheus exporter, Yealink, ylctl">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Netquor Technologies">
+<meta name="geo.region" content="US-ND">
+<meta name="geo.placename" content="Fargo-Moorhead">
+<link rel="canonical" href="https://netquor.github.io/netquor.dev/">
 <meta name="theme-color" content="#050912">
-<meta property="og:title" content="Netquor Development">
-<meta property="og:description" content="Public development &amp; research projects from Netquor Technologies. All code is public and free/open-source.">
+<meta property="og:site_name" content="Netquor Development">
+<meta property="og:title" content="Netquor Development | Open-Source Hitron CODA Modem Tools, Fargo ND">
+<meta property="og:description" content="Public development and research from Netquor Technologies in Fargo-Moorhead: Hitron CODA modem API docs, exporter and CLI, Yealink phone tooling. All free and open source.">
 <meta property="og:image" content="https://netquor.github.io/netquor.dev/assets/brand/social-png-nq-og-image-1200x630.png">
+<meta property="og:image:alt" content="Netquor Technologies logo">
+<meta property="og:url" content="https://netquor.github.io/netquor.dev/">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Netquor Development">
+<meta name="twitter:description" content="Open-source Hitron CODA modem tooling, Yealink tools and DOCSIS research from Fargo-Moorhead.">
+<meta name="twitter:image" content="https://netquor.github.io/netquor.dev/assets/brand/social-png-nq-og-image-1200x630.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://netquor.github.io/netquor.dev/#org","name":"Netquor Technologies","url":"https://netquor.com","logo":"https://netquor.github.io/netquor.dev/assets/brand/icon-svg-nq-emblem-color.svg","sameAs":["https://github.com/Netquor"],"areaServed":["Fargo, ND","Moorhead, MN","Upper Midwest"],"description":"Netquor Technologies builds and publishes open-source networking, VoIP and device-management tooling."},
+{"@type":"WebSite","@id":"https://netquor.github.io/netquor.dev/#site","url":"https://netquor.github.io/netquor.dev/","name":"Netquor Development","publisher":{"@id":"https://netquor.github.io/netquor.dev/#org"},"inLanguage":"en"},
+{"@type":"SoftwareSourceCode","name":"hitron","description":"Reverse-engineered API documentation, OpenAPI specs, Python client, Prometheus exporter and terminal dashboard for Hitron CODA60, CODA-57 and HT-EM5 modems.","codeRepository":"https://github.com/Netquor/hitron","programmingLanguage":["Python","Go"],"url":"https://hitron.netquor.dev","author":{"@id":"https://netquor.github.io/netquor.dev/#org"}},
+{"@type":"SoftwareSourceCode","name":"ylctl","description":"Command-line tool to diagnose and bring up Yealink desk phones from inside the network.","codeRepository":"https://github.com/Netquor/ylctl","programmingLanguage":"Go","license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@id":"https://netquor.github.io/netquor.dev/#org"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does this work with a Midco or Midcontinent modem?","acceptedAnswer":{"@type":"Answer","text":"Our hitron project supports Hitron CODA-series cable modems (CODA60, CODA-57, plus experimental CODA 4x8x). If your cable provider, including Midco (Midcontinent) in the Fargo-Moorhead area, supplied one of these models, the tools may work. Netquor is not affiliated with Midco."}},
+{"@type":"Question","name":"Do you distribute Midco modem firmware?","acceptedAnswer":{"@type":"Answer","text":"No. We do not distribute firmware. Our documentation describes the API, routes and quirks observed in Hitron CODA firmware so you can monitor and understand your own device."}},
+{"@type":"Question","name":"Is the code free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All Netquor Development code is public and free open source, under permissive licenses such as MIT and Apache-2.0."}},
+{"@type":"Question","name":"Where is Netquor based?","acceptedAnswer":{"@type":"Answer","text":"Netquor Technologies serves the Fargo-Moorhead area and the wider Midwest."}}
+]}
+]}
+</script>
 <link rel="icon" type="image/svg+xml" href="assets/brand/icon-svg-favicon.svg">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
@@ -29,6 +57,7 @@
   </a>
   <nav class="topnav" aria-label="Primary">
     <a href="#projects">Projects</a>
+    <a href="#local">Midco modems</a>
     <a href="#approach">Approach</a>
     <a href="#open">Open source</a>
     <a href="#contact">Work with us</a>
@@ -45,11 +74,11 @@
 <main id="main">
 <section id="top" class="hero">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="dot"></span> Netquor Technologies · Public development &amp; research</p>
+    <p class="eyebrow"><span class="dot"></span> Netquor Technologies · Fargo–Moorhead · Public development &amp; research</p>
     <h1>Infrastructure tooling,<br><span class="grad">built in the open.</span></h1>
     <p class="lede">
       We reverse-engineer the gear that runs networks, then ship the documentation, clients and
-      tooling we wished already existed. Everything here is public, and free to use, fork, and improve.
+      tooling we wished already existed, from Hitron CODA cable modems to Yealink desk phones. Built in the Midwest. Everything here is public, and free to use, fork, and improve.
     </p>
     <div class="cta-row">
       <a class="btn primary" href="#projects">Explore projects</a>
@@ -145,7 +174,34 @@
         <a class="btn" href="https://github.com/Netquor/netquor.dev" rel="noopener">Fork this site</a>
       </div>
     </div>
-    <img class="open-logo" src="assets/brand/primary-svg-nq-logo-primary-color-dark.svg" alt="Netquor Technologies logo" width="420" height="252" loading="lazy">
+    <img class="open-logo" src="assets/brand/primary-svg-nq-logo-primary-color-dark.svg" alt="Netquor Technologies logo, Fargo-Moorhead open-source developers" width="420" height="252" loading="lazy">
+  </div>
+</section>
+
+<section id="local" class="section">
+  <div class="section-head">
+    <p class="eyebrow">Fargo · Moorhead · Midwest</p>
+    <h2>Got a Midco modem? Start here.</h2>
+    <p class="muted">Netquor is a Fargo–Moorhead technology company. If your cable provider, such as Midco (Midcontinent Communications), gave you a Hitron CODA modem, our open-source <a href="https://hitron.netquor.dev" rel="noopener">hitron</a> toolkit can show you what the modem is doing: downstream and upstream signal levels, SNR, codeword errors, DOCSIS lock state and the modem's firmware API.</p>
+  </div>
+  <div class="grid cols4">
+    <div class="card glass flat"><h3>Modem monitoring</h3><p>Live signal and error stats for CODA60, CODA-57 and HT-EM5, in a terminal or in Grafana.</p></div>
+    <div class="card glass flat"><h3>Firmware API docs</h3><p>Every route and quirk we found in Hitron CODA firmware, documented as OpenAPI. We publish documentation, not firmware images.</p></div>
+    <div class="card glass flat"><h3>Prometheus exporter</h3><p>Track your cable connection over time and alert before the technician has to visit.</p></div>
+    <div class="card glass flat"><h3>Local, independent</h3><p>Built in Fargo–Moorhead for the Midwest. Netquor is independent and not affiliated with Midco or Hitron.</p></div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="section-head">
+    <p class="eyebrow">FAQ</p>
+    <h2>Common questions</h2>
+  </div>
+  <div class="faq">
+    <details class="glass" open><summary>Does this work with a Midco or Midcontinent modem?</summary><p>hitron supports Hitron CODA-series cable modems (CODA60, CODA-57, plus experimental CODA 4x8x). If Midco in the Fargo–Moorhead area supplied one of these models, the tools may work. Check the <a href="https://hitron.netquor.dev" rel="noopener">hitron docs</a> for your model. Netquor is not affiliated with Midco.</p></details>
+    <details class="glass"><summary>Do you distribute Midco modem firmware?</summary><p>No. We do not host or distribute firmware. Our documentation describes the API, routes and behavior of Hitron CODA firmware so you can monitor and understand your own device.</p></details>
+    <details class="glass"><summary>Is the code really free?</summary><p>Yes. Everything is public and open source under permissive licenses (MIT and Apache-2.0).</p></details>
+    <details class="glass"><summary>Where is Netquor based?</summary><p>Netquor Technologies serves the Fargo–Moorhead area and the wider Midwest. Visit <a href="https://netquor.com" rel="noopener">netquor.com</a> to get in touch.</p></details>
   </div>
 </section>
 

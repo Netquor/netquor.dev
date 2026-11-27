@@ -120,6 +120,7 @@ main { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
 .section-head p.muted { margin-top: .9rem; }
 .sub { margin: 3rem 0 1rem; font-size: 1.15rem; color: var(--ink-soft); }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.grid.two { grid-template-columns: repeat(2, 1fr); }
 .grid.cols4 { grid-template-columns: repeat(4, 1fr); }
 .card { padding: 1.7rem; display: flex; flex-direction: column; gap: 1rem; transition: transform .3s, border-color .3s; }
 .card:hover { transform: translateY(-6px); }
@@ -139,7 +140,7 @@ main { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
 .card-links { display: flex; gap: .5rem; flex-wrap: wrap; }
 .card.flat h3 { font-size: 1.2rem; } .card.flat { gap: .6rem; }
 .num { font: 500 .8rem var(--mono); color: var(--accent); }
-.mini-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .mini { display: flex; flex-direction: column; gap: .3rem; padding: 1.1rem 1.2rem; text-decoration: none; color: var(--ink); border-radius: 18px; transition: transform .25s; }
 .mini:hover { transform: translateY(-3px); }
 .mini b { font: 600 .95rem var(--mono); } .mini span { color: var(--ink-dim); font-size: .85rem; }
@@ -158,12 +159,12 @@ main { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
 
 @media (max-width: 920px) {
   .hero, .open { grid-template-columns: 1fr; } .hero-card { transform: none; }
-  .grid, .grid.cols4 { grid-template-columns: 1fr 1fr; } .stats, .mini-grid { grid-template-columns: 1fr 1fr; }
+  .grid, .grid.cols4, .grid.two { grid-template-columns: 1fr 1fr; } .stats, .mini-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 820px) { .topnav { display: none; } .actions { margin-left: auto; } }
 @media (max-width: 640px) {
   .topnav { display: none; } .topbar { justify-content: space-between; } .actions { margin-left: auto; }
-  .grid, .grid.cols4, .stats, .mini-grid { grid-template-columns: 1fr; }
+  .grid, .grid.cols4, .grid.two, .stats, .mini-grid { grid-template-columns: 1fr; }
   .brand .dim { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
